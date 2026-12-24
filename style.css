@@ -451,3 +451,76 @@ body {
     color: gray;
     font-size: 14px;
 }
+.fikrho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 80px 5%;
+    background: #f8f8f8;
+}
+
+.fikri-matn {
+    width: 35%;
+    padding-right: 20px;
+    color: #1b385e;
+}
+
+.fikri-matn h2 {
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.fikri-matn p {
+    color: gray;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.qutii-fikr {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.fikr {
+    width: 30%;
+    background: #1b385e;
+    color: white;
+    padding: 25px;
+}
+
+.qutii-fikr .fikr {
+    width: 100%;
+}
+
+.shaxsi-fikr {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.shaxsi-fikr img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.shaxsi-fikr h3 {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.fikr h4 {
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.fikr p {
+    color: #c3d1e4;
+    line-height: 1.5;
+}
