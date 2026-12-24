@@ -340,3 +340,61 @@ body {
     width: 100%;
     height: auto;
 }
+.omuzish {
+    background: #f8f8f8;
+    padding: 70px 5%;
+    color: #1b385e;
+}
+
+.qismi-omuzish {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.qutihо {
+    width: 50%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.quticha {
+    background: #eff2f8;
+    padding: 20px;
+}
+
+.shumora {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffcc44;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.quticha p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.aksi-omuzish {
+    
+    width: 40%;
+    border: 5px solid #ffcc44;
+    padding: 1px;
+
+
+   
+   
+}
+
+.aksi-omuzish img {
+    width: 100%;
+ 
+    margin: -30px -30px 1px;
+    box-shadow: 5px 5px 10px rgba(12, 9, 4, 0.253);
+}
