@@ -398,3 +398,56 @@ body {
     margin: -30px -30px 1px;
     box-shadow: 5px 5px 10px rgba(12, 9, 4, 0.253);
 }
+.darsho {
+    background: #eff2f8;
+    padding: 70px 5%;
+    color: #1b385e;
+}
+
+.qutii-dars {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.dars {
+    background: #f8f8f8;
+    padding: 25px;
+}
+
+.dars h3 {
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.dars p {
+    color: gray;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.malumoti-dars {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.tugmai-dars {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.ozmoish {
+    background: #ffcc44;
+    color: #1b385e;
+    border: none;
+    padding: 15px 50px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.tugmai-dars p {
+    color: gray;
+    font-size: 14px;
+}
