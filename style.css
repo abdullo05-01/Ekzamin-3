@@ -176,3 +176,84 @@ body {
     padding: 12px 25px;
     cursor: pointer;
 }
+.muallif {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f0f3f5;
+    padding: 80px 5%;
+    gap: 60px;
+}
+
+.foto {
+    width: 40%;
+    border: 5px solid #ffcc44;
+    padding: 5px;
+}
+
+.foto img {
+    width: 100%;
+    margin: -50px -40px 0px;
+   
+}
+
+.malumot {
+    width: 45%;
+    color: #1b385e;
+}
+
+.nom {
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.nom::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 2px;
+    background: #ffcc44;
+    margin-top: 15px;
+}
+
+.sharh-muallif {
+    color: gray;
+    line-height: 1.8;
+}
+
+.raqamho {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+.raqam h2 {
+    font-size: 35px;
+    font-weight: normal;
+}
+
+.raqam p {
+    font-size: 13px;
+    color: gray;
+}
+
+.aloqa {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #1b385e;
+    padding: 15px;
+}
+
+.qr {
+    width: 90px;
+}
+
+.tamос {
+    color: white;
+}
+
+.tamос h3 {
+    color: #ffcc44;
+}
