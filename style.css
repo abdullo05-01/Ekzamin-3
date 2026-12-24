@@ -119,3 +119,60 @@ body {
     width: 100%;
     height: auto;
 }
+.kitobho {
+    background: #f8f8f8;
+    padding: 80px 5%;
+    color: #1b385e;
+}
+
+.sarlavha {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.quti {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.kitob {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 45%;
+}
+
+.aks {
+    width: 45%;
+    height: auto;
+    box-shadow: 0 2px 8px gray;
+}
+
+.matn {
+    width: 50%;
+}
+
+.narh {
+    color: orange;
+    margin: 10px 0;
+}
+
+.sharh {
+    color: gray;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.nav {
+    margin-bottom: 15px;
+}
+
+.tugma {
+    background: transparent;
+    border: 1px solid orange;
+    color: #1b385e;
+    padding: 12px 25px;
+    cursor: pointer;
+}
