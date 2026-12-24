@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1b385e;
+    color: white;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 15px 5%;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.social {
+    display: flex;
+    gap: 8px;
+}
+
+.social i {
+    background: white;
+    color: black;
+    font-size: 18px;
+    padding: 10px;
+
+  
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+    margin-left: auto;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.order-btn {
+    background: #ffcc44;
+    color: #1b385e;
+    padding: 15px 35px;
+    border: none;
+    cursor: pointer;
+}
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 7%;
+    gap: 40px;
+    min-height: 80vh;
+}
+
+.content {
+    width: 48%;
+}
+
+.welcome {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.title {
+    font-size: 45px;
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #c3d1e4;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.demo {
+    color: white;
+    text-decoration: underline;
+}
+
+.info {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.pages, .length, .rating {
+    font-size: 18px;
+}
+
+.info small {
+    color: #c3d1e4;
+}
+
+.book {
+    width: 45%;
+}
+
+.book img {
+    width: 100%;
+    height: auto;
+}
