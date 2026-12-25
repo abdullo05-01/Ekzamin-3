@@ -5,11 +5,15 @@
 }
 
 body {
+    max-width: 1200px;
+    margin: auto;
     background-color: #1b385e;
     color: white;
 }
 
 .header {
+    max-width: 1200px;
+    margin: auto;
     display: flex;
     align-items: center;
     padding: 15px 5%;
